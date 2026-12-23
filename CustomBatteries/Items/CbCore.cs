@@ -187,7 +187,7 @@ internal abstract class CbCore
             string imageFilePath = null;
 
             if (this.PluginFolder != null && this.IconFileName != null)
-                imageFilePath = IOUtilities.Combine(CbDatabase.ExecutingFolder, this.PluginFolder, this.IconFileName);
+                imageFilePath = System.IO.Path.Combine(CbDatabase.ExecutingFolder, this.PluginFolder, this.IconFileName);
 
             if (imageFilePath != null && File.Exists(imageFilePath))
                 this.Sprite = ImageUtils.LoadSpriteFromFile(imageFilePath);
